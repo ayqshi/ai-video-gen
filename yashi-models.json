@@ -1,0 +1,9 @@
+{
+ "models": [
+  {
+   "file": "forge-core.onnx",
+   "name": "forge-core",
+   "meta": "forge-core.meta.json"
+  }
+ ]
+}
