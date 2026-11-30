@@ -1,9 +1,9 @@
 {
  "models": [
   {
-   "file": "forge-core.onnx",
-   "name": "forge-core",
-   "meta": "forge-core.meta.json"
+   "file": "yashi-1-1.onnx",
+   "name": "yashi-1-1",
+   "meta": "yashi-1-1.meta.json"
   }
  ]
 }
